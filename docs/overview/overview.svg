@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 1166" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Basic Formal Ontology (BFO) 2020 architecture</title>
+<desc id="d">Entity: Continuant, Occurrent; Continuants: Independent continuant, Specifically dependent continuant, Generically dependent continuant; Continuants in detail: Material entity, Immaterial entity, Quality, Realizable entity; Occurrents: Process, Process boundary, Temporal region, Spatiotemporal region</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Basic Formal Ontology (BFO) 2020</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">The top-level ontology that other ontologies extend, ISO/IEC 21838-2</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">36 classes · 40 properties</text>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Entity</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Everything that exists</text>
+<rect x="24" y="359.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="359.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="393.0" font-size="18" fill="#23617a" font-weight="700">Continuants</text>
+<text x="46.0" y="416.0" font-size="13" fill="#4c5d69" font-weight="400">Things that persist through</text>
+<text x="46.0" y="434.0" font-size="13" fill="#4c5d69" font-weight="400">time</text>
+<rect x="24" y="617.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="617.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="651.0" font-size="18" fill="#008881" font-weight="700">Continuants in</text>
+<text x="46.0" y="674.0" font-size="18" fill="#008881" font-weight="700">detail</text>
+<text x="46.0" y="697.0" font-size="13" fill="#4c5d69" font-weight="400">What domain ontologies</text>
+<text x="46.0" y="715.0" font-size="13" fill="#4c5d69" font-weight="400">usually extend</text>
+<rect x="24" y="900.0" width="1710.0" height="152.0" rx="16" fill="#f8efe5"/><rect x="24" y="900.0" width="6" height="152.0" rx="3" fill="#9a5a1e"/>
+<text x="46.0" y="934.0" font-size="18" fill="#9a5a1e" font-weight="700">Occurrents</text>
+<text x="46.0" y="957.0" font-size="13" fill="#4c5d69" font-weight="400">Things that unfold in time</text>
+<path d="M1366.0 379.0L1366.0 352.5Q1366.0 343.5 1357.0 343.5L818.0 343.5Q809.0 343.5 809.0 334.5L809.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M634.0 379.0L634.0 352.5Q634.0 343.5 643.0 343.5L800.0 343.5Q809.0 343.5 809.0 334.5L809.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1000.0 379.0L1000.0 352.5Q1000.0 343.5 991.0 343.5L818.0 343.5Q809.0 343.5 809.0 334.5L809.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1183.0 637.0L1183.0 587.6Q1183.0 578.6 1192.0 578.6L1403.0 578.6Q1412.0 578.6 1412.0 569.6L1412.0 491.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 637.0L1549.0 587.6Q1549.0 578.6 1540.0 578.6L1421.0 578.6Q1412.0 578.6 1412.0 569.6L1412.0 491.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M451.0 637.0L451.0 558.4Q451.0 549.4 460.0 549.4L581.0 549.4Q590.0 549.4 590.0 540.4L590.0 491.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M817.0 637.0L817.0 558.4Q817.0 549.4 808.0 549.4L599.0 549.4Q590.0 549.4 590.0 540.4L590.0 491.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1147.0 920.0L1147.0 900.5Q1147.0 891.5 1138.0 891.5L1001.0 891.5Q992.0 891.5 992.0 882.5L992.0 558.4Q992.0 549.4 1001.0 549.4L1166.0 549.4Q1175.0 549.4 1175.0 540.4L1175.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1513.0 920.0L1513.0 900.5Q1513.0 891.5 1504.0 891.5L1001.0 891.5Q992.0 891.5 992.0 882.5L992.0 558.4Q992.0 549.4 1001.0 549.4L1166.0 549.4Q1175.0 549.4 1175.0 540.4L1175.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M817.0 920.0L817.0 900.5Q817.0 891.5 826.0 891.5L983.0 891.5Q992.0 891.5 992.0 882.5L992.0 558.4Q992.0 549.4 1001.0 549.4L1166.0 549.4Q1175.0 549.4 1175.0 540.4L1175.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M451.0 920.0L451.0 900.5Q451.0 891.5 460.0 891.5L983.0 891.5Q992.0 891.5 992.0 882.5L992.0 558.4Q992.0 549.4 1001.0 549.4L1166.0 549.4Q1175.0 549.4 1175.0 540.4L1175.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1304.0 491.0L1304.0 598.8Q1304.0 607.8 1295.0 607.8L671.0 607.8Q662.0 607.8 662.0 598.8L662.0 491.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1304.0 491.0L1304.0 598.8Q1304.0 607.8 1295.0 607.8L671.0 607.8Q662.0 607.8 662.0 598.8L662.0 491.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M992.0 491.0L992.0 514.7Q992.0 520.2 997.5 520.2L997.5 520.2Q1003.0 520.2 1003.0 525.7L1003.0 768.5Q1003.0 777.5 1012.0 777.5L1102.0 777.5Q1111.0 777.5 1111.0 786.5L1111.0 920.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M992.0 491.0L992.0 514.7Q992.0 520.2 997.5 520.2L997.5 520.2Q1003.0 520.2 1003.0 525.7L1003.0 768.5Q1003.0 777.5 1012.0 777.5L1102.0 777.5Q1111.0 777.5 1111.0 786.5L1111.0 920.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1211.0 749.0L1211.0 854.0Q1211.0 863.0 1220.0 863.0L1514.0 863.0Q1523.0 863.0 1523.0 854.0L1523.0 749.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1211.0 749.0L1211.0 854.0Q1211.0 863.0 1220.0 863.0L1514.0 863.0Q1523.0 863.0 1523.0 854.0L1523.0 749.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1183.0 749.0L1183.0 768.5Q1183.0 777.5 1183.0 786.5L1183.0 920.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1183.0 749.0L1183.0 768.5Q1183.0 777.5 1183.0 786.5L1183.0 920.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1549.0 920.0L1549.0 843.5Q1549.0 834.5 1540.0 834.5L1264.0 834.5Q1255.0 834.5 1255.0 843.5L1255.0 920.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1549.0 920.0L1549.0 843.5Q1549.0 834.5 1540.0 834.5L1264.0 834.5Q1255.0 834.5 1255.0 843.5L1255.0 920.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1340.0 491.0L1340.0 511.2Q1340.0 520.2 1331.0 520.2L1037.0 520.2Q1028.0 520.2 1028.0 511.2L1028.0 491.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1340.0 491.0L1340.0 511.2Q1340.0 520.2 1331.0 520.2L1037.0 520.2Q1028.0 520.2 1028.0 511.2L1028.0 491.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1376.0 491.0L1376.0 511.2Q1376.0 520.2 1367.0 520.2L1367.0 520.2Q1358.0 520.2 1358.0 529.2L1358.0 797.0Q1358.0 806.0 1349.0 806.0L1228.0 806.0Q1219.0 806.0 1219.0 815.0L1219.0 920.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1376.0 491.0L1376.0 511.2Q1376.0 520.2 1367.0 520.2L1367.0 520.2Q1358.0 520.2 1358.0 529.2L1358.0 797.0Q1358.0 806.0 1349.0 806.0L1228.0 806.0Q1219.0 806.0 1219.0 815.0L1219.0 920.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M626.0 491.0L626.0 511.2Q626.0 520.2 635.0 520.2L947.0 520.2Q956.0 520.2 956.0 511.2L956.0 491.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M626.0 491.0L626.0 511.2Q626.0 520.2 635.0 520.2L947.0 520.2Q956.0 520.2 956.0 511.2L956.0 491.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1139.0 749.0L1139.0 797.0Q1139.0 806.0 1130.0 806.0L818.0 806.0Q809.0 806.0 809.0 797.0L809.0 749.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1139.0 749.0L1139.0 797.0Q1139.0 806.0 1130.0 806.0L818.0 806.0Q809.0 806.0 809.0 797.0L809.0 749.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1559.0 749.0L1559.0 768.5Q1559.0 777.5 1568.0 777.5L1576.0 777.5Q1585.0 777.5 1585.0 786.5L1585.0 920.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1559.0 749.0L1559.0 768.5Q1559.0 777.5 1568.0 777.5L1576.0 777.5Q1585.0 777.5 1585.0 786.5L1585.0 920.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="944.0" y="596.8" width="78.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="983.0" y="612.3" font-size="13" fill="#8a4315" text-anchor="middle">bearer of</text>
+<rect x="997.2" y="766.5" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1057.0" y="782.0" font-size="13" fill="#8a4315" text-anchor="middle">participates in</text>
+<rect x="1293.5" y="852.0" width="147.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1367.0" y="867.5" font-size="13" fill="#8a4315" text-anchor="middle">has continuant part</text>
+<rect x="1147.4" y="766.5" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1183.0" y="782.0" font-size="13" fill="#8a4315" text-anchor="middle">environs</text>
+<rect x="1338.8" y="823.5" width="126.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1402.0" y="839.0" font-size="13" fill="#8a4315" text-anchor="middle">temporal part of</text>
+<rect x="1131.2" y="509.2" width="105.7" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1184.0" y="524.7" font-size="13" fill="#8a4315" text-anchor="middle">is carrier of</text>
+<rect x="1228.8" y="795.0" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1288.5" y="810.5" font-size="13" fill="#8a4315" text-anchor="middle">participates in</text>
+<rect x="745.0" y="509.2" width="91.9" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="791.0" y="524.7" font-size="13" fill="#8a4315" text-anchor="middle">concretizes</text>
+<rect x="907.4" y="795.0" width="133.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="974.0" y="810.5" font-size="13" fill="#8a4315" text-anchor="middle">material basis of</text>
+<rect x="1536.4" y="766.5" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1572.0" y="782.0" font-size="13" fill="#8a4315" text-anchor="middle">environs</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Continuant</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >continuant part of</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >has continuant part</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Occurrent</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >has occurrent part</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >has temporal part</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >occurrent part of</text>
+<rect x="1240.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1240.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1252.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Independent continuant</text>
+<text x="1464.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="1252.0" y="433.0" font-size="13.5" fill="#19242d" >bearer of</text>
+<text x="1252.0" y="454.0" font-size="13.5" fill="#19242d" >is carrier of</text>
+<text x="1252.0" y="475.0" font-size="13.5" fill="#19242d" >located in</text>
+<rect x="508.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M508.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="520.0" y="402.0" font-size="13" fill="#fff" font-weight="700">Specifically dependent cont…</text>
+<text x="732.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="520.0" y="433.0" font-size="13.5" fill="#19242d" >inheres in</text>
+<text x="520.0" y="454.0" font-size="13.5" fill="#19242d" >specifically depends on</text>
+<text x="520.0" y="475.0" font-size="13.5" fill="#19242d" >concretizes</text>
+<rect x="874.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M874.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="886.0" y="402.0" font-size="13" fill="#fff" font-weight="700">Generically dependent conti…</text>
+<text x="1098.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="886.0" y="433.0" font-size="13.5" fill="#19242d" >generically depends on</text>
+<text x="886.0" y="454.0" font-size="13.5" fill="#19242d" >is concretized by</text>
+<text x="886.0" y="475.0" font-size="13.5" fill="#19242d" >participates in</text>
+<rect x="1057.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Material entity</text>
+<text x="1281.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4</text>
+<text x="1069.0" y="691.0" font-size="13.5" fill="#19242d" >object</text>
+<text x="1069.0" y="712.0" font-size="13.5" fill="#19242d" >fiat object part</text>
+<text x="1069.0" y="733.0" font-size="13.5" fill="#19242d" >object aggregate</text>
+<rect x="1423.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Immaterial entity</text>
+<text x="1647.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">11</text>
+<text x="1435.0" y="691.0" font-size="13.5" fill="#19242d" >site</text>
+<text x="1435.0" y="712.0" font-size="13.5" fill="#19242d" >continuant fiat boundary</text>
+<text x="1435.0" y="733.0" font-size="13.5" fill="#19242d" >spatial region</text>
+<rect x="325.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Quality</text>
+<text x="549.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2</text>
+<text x="337.0" y="691.0" font-size="13.5" fill="#19242d" >relational quality</text>
+<rect x="691.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Realizable entity</text>
+<text x="915.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4</text>
+<text x="703.0" y="691.0" font-size="13.5" fill="#19242d" >disposition</text>
+<text x="703.0" y="712.0" font-size="13.5" fill="#19242d" >role</text>
+<rect x="1057.0" y="920.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M1057.0 930.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="1069.0" y="943.0" font-size="15" fill="#fff" font-weight="700">Process</text>
+<text x="1281.0" y="943.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2</text>
+<text x="1069.0" y="974.0" font-size="13.5" fill="#19242d" >history</text>
+<rect x="1423.0" y="920.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M1423.0 930.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="1435.0" y="943.0" font-size="15" fill="#fff" font-weight="700">Process boundary</text>
+<text x="1647.0" y="943.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="1435.0" y="974.0" font-size="13.5" fill="#19242d" >occupies spatiotemporal region</text>
+<text x="1435.0" y="995.0" font-size="13.5" fill="#19242d" >occupies temporal region</text>
+<text x="1435.0" y="1016.0" font-size="13.5" fill="#19242d" >occurs in</text>
+<rect x="691.0" y="920.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M691.0 930.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="703.0" y="943.0" font-size="15" fill="#fff" font-weight="700">Temporal region</text>
+<text x="915.0" y="943.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">5</text>
+<text x="703.0" y="974.0" font-size="13.5" fill="#19242d" >one-dimensional temporal region</text>
+<text x="703.0" y="995.0" font-size="13.5" fill="#19242d" >zero-dimensional temporal region</text>
+<rect x="325.0" y="920.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M325.0 930.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="337.0" y="943.0" font-size="15" fill="#fff" font-weight="700">Spatiotemporal region</text>
+<text x="549.0" y="943.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="337.0" y="974.0" font-size="13.5" fill="#19242d" >spatially projects onto</text>
+<text x="337.0" y="995.0" font-size="13.5" fill="#19242d" >temporally projects onto</text>
+<text x="46.0" y="1090.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 1086.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="1090.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 1086.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="1090.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="1090.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 1110.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="1138.0" font-size="13" fill="#4c5d69" >Source: BFO 2020, release 2024-01-29</text>
+</svg>
